@@ -803,4 +803,39 @@ label {
     .VacancyColumn {
         width: 85%;
     }
+    /* Fix mobile page alignment and width */
+
+.row {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.columnLeft,
+.columnCentre,
+.columnRight {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+.columnCentre {
+    min-height: auto;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Prevent content from being compressed */
+.columnCentre > * {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Make images fit the available width */
+.columnCentre img {
+    max-width: 100%;
+    height: auto;
+}
 }
