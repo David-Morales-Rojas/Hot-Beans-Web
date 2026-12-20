@@ -1,4 +1,4 @@
-﻿body {
+body {
     margin: 10px;
     background-color: #241812;
 }
@@ -843,4 +843,271 @@ label {
     max-width: 100%;
     height: auto;
 }
+}
+
+/**************************************************************
+  FINAL LAYOUT AND NAVIGATION OVERRIDES
+  These rules intentionally appear at the end so they take
+  priority over earlier styles in this stylesheet.
+**************************************************************/
+
+* {
+    box-sizing: border-box;
+}
+
+/* Desktop header and navigation */
+.HeaderColumnLeft {
+    background-image: url('HBLogo.PNG');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.topnav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 13px;
+    min-height: 68px;
+    padding: 14px 18px;
+    background-color: #38251B;
+    border-radius: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.topnav a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 1 auto;
+    width: auto;
+    min-width: 95px;
+    height: 48px;
+    padding: 0 17px;
+    background-color: #A66A3F;
+    border: 2px solid #D2A679;
+    border-radius: 8px;
+    color: #FFF1DC;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.topnav a:hover {
+    background-color: #D2A679;
+    color: #241812;
+    border-color: #FFF1DC;
+}
+
+/* Keep the three-column page structure aligned on larger screens */
+.row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Tablet layout */
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+    .topnav {
+        flex-wrap: wrap;
+        gap: 9px;
+        padding: 12px;
+    }
+
+    .topnav a {
+        min-width: 120px;
+        height: 46px;
+        padding: 0 12px;
+        font-size: 13px;
+    }
+
+    .row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .columnLeft,
+    .columnRight {
+        width: 5%;
+    }
+
+    .columnCentre {
+        width: 88%;
+        min-height: auto;
+        box-sizing: border-box;
+    }
+
+    .EmployeeGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .VacancyColumn {
+        width: 85%;
+    }
+}
+
+/* Phone layout */
+@media screen and (max-width: 600px) {
+    body {
+        margin: 5px;
+    }
+
+    .HeaderRow {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        height: 90px;
+    }
+
+    .HeaderColumnLeft {
+        float: none;
+        flex: 0 0 25%;
+        width: 25%;
+        height: 90px;
+        min-width: 0;
+        border-radius: 12px 0 0 0;
+        background: #6F4E37 url('HBLogo.PNG') center / contain no-repeat;
+    }
+
+    .HeaderColumnRight {
+        float: none;
+        flex: 1 1 75%;
+        width: 75%;
+        height: 90px;
+        min-height: 0;
+        overflow: hidden;
+        border-radius: 0 12px 0 0;
+        text-align: center;
+    }
+
+    .HeaderTitle {
+        margin: 0;
+        padding-top: 12px;
+        font-size: 23px;
+    }
+
+    .HeaderText {
+        margin: 0;
+        padding: 5px 3px;
+        font-size: 11px;
+    }
+
+    .topnav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 7px;
+        min-height: 0;
+        padding: 10px 7px;
+        margin: 0;
+        border-radius: 0 0 12px 12px;
+    }
+
+    .topnav a {
+        flex: 1 1 29%;
+        min-width: 0;
+        width: auto;
+        height: 42px;
+        padding: 6px 4px;
+        font-size: 12px;
+        white-space: normal;
+    }
+
+    .row {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .columnLeft,
+    .columnCentre,
+    .columnRight {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+        box-sizing: border-box;
+    }
+
+    .columnCentre {
+        min-height: auto;
+        padding: 10px;
+        border-radius: 15px;
+    }
+
+    .columnCentre > * {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .columnCentre img,
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .EmployeeGrid {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .EmployeeSlot,
+    .EmployeeSlot.CEO {
+        width: 100%;
+        min-height: auto;
+        padding: 12px;
+        gap: 12px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .EmployeeSlot img,
+    .EmployeeSlot.CEO img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+    }
+
+    .VacancyColumn,
+    .VacancySlot {
+        width: 100%;
+        min-height: auto;
+        padding: 12px;
+    }
+
+    .ResourceGrid {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .ContactDetails {
+        width: 100%;
+        padding: 12px;
+    }
+
+    #SignupForm {
+        width: 100%;
+    }
+
+    #SignupForm input {
+        max-width: 100%;
+    }
+
+    .footer {
+        width: 100%;
+        height: 70px;
+        margin: 15px 0;
+        padding: 0;
+        background-position: left center, center center, right center;
+    }
 }
