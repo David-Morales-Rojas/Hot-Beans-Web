@@ -1,0 +1,186 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up - Hot Beans Web</title>
+
+    <link rel="stylesheet" href="StyleSheet.css">
+</head>
+
+<body>
+
+    <!-- Sticky Header and Navigation -->
+    <div class="StickyHeader">
+
+        <div class="HeaderRow">
+
+            <div class="HeaderColumnLeft"></div>
+
+            <div class="HeaderColumnRight">
+
+                <h1 class="HeaderTitle">Hot Beans Web</h1>
+
+                <p class="HeaderText">
+                    All text is copyrighted (C) by Hot Beans Web 2026
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Navigation Bar -->
+
+        <div class="topnav">
+            <a href="index.html">Home</a>
+            <a href="CompanyProfile.html">Company Profile</a>
+            <a href="employees.html">Employees</a>
+            <a href="CurrentVacancies.html">Current Vacancies</a>
+            <a href="WorkForUs.html">Work For Us!</a>
+            <a href="UsefulLinks.html">Useful Links</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </div>
+
+
+    </div>
+
+
+    <!-- Main Page Layout -->
+    <div class="row">
+
+        <!-- Left Column -->
+        <div class="columnLeft"></div>
+
+
+        <!-- Centre Column -->
+        <div class="columnCentre">
+
+            <div class="SignupContainer">
+
+
+                <h1>Apply for One of Our Positions</h1>
+
+                <p>Create an account to begin your application with Hot Beans Web.</p>
+
+                <form id="SignupForm" novalidate>
+
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName"
+                           placeholder="Enter your first name">
+                    <span id="firstNameError" class="ErrorMessage"></span>
+
+
+                    <label for="secondName">Second Name</label>
+                    <input type="text" id="secondName"
+                           placeholder="Enter your second name">
+                    <span id="secondNameError" class="ErrorMessage"></span>
+
+
+                    <label>Are you a UK resident?</label>
+
+                    <div class="ResidentOptions">
+                        <label>
+                            <input type="radio" name="ukResident"
+                                   value="Yes">
+                            Yes
+                        </label>
+
+                        <label>
+                            <input type="radio" name="ukResident"
+                                   value="No">
+                            No
+                        </label>
+                    </div>
+
+                    <span id="residentError" class="ErrorMessage"></span>
+
+
+                    <label>Telephone Number or Email</label>
+
+                    <div class="ContactFields">
+                        <div>
+                            <input type="tel" id="telephone"
+                                   placeholder="Enter Telephone">
+                        </div>
+
+                        <div>
+                            <input type="email" id="email"
+                                   placeholder="Enter Email">
+                        </div>
+                    </div>
+
+                    <span id="contactError" class="ErrorMessage"></span>
+
+
+                    <label for="password">Create Password</label>
+                    <input type="password" id="password"
+                           placeholder="Enter password">
+                    <span id="passwordError" class="ErrorMessage"></span>
+
+
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                           placeholder="Confirm password">
+                    <span id="confirmPasswordError" class="ErrorMessage"></span>
+
+
+                    <button type="submit">Create Account</button>
+
+                    <p id="successMessage"></p>
+
+                </form>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- Right Column -->
+        <div class="columnRight"></div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <div class="footer"></div>
+
+    <table class="SocialMediaTable">
+
+        <tr>
+
+            <td>
+                <img width="50" height="50"
+                     src="fb.jpg" alt="Facebook">
+            </td>
+
+            <td>
+                <img width="50" height="50"
+                     src="X.jpg" alt="Twitter">
+            </td>
+
+            <td>
+                <img width="50" height="50"
+                     src="insta.jpg" alt="Instagram">
+            </td>
+
+            <td>
+                <img width="50" height="50"
+                     src="LI.png" alt="LinkedIn">
+            </td>
+
+        </tr>
+
+    </table>
+
+
+    <!-- External JavaScript File -->
+    <script src="SignUp.js"></script>
+
+</body>
+
+</html>
+
