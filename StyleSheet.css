@@ -637,10 +637,11 @@ label {
     height: 90px;
     border-radius: 12px 0 0 0;
 
+    background-color: #6F4E37;
     background-image: url('HBLogo.PNG');
-    background-size: contain;
-    background-position: center;
     background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
 }
 
 .HeaderColumnRight {
