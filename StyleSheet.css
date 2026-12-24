@@ -168,9 +168,9 @@ body {
 
 .footer {
     text-align: center;
-    margin-left: 40vh;
+    margin: 15px auto;
     padding: 1%;
-    width: 100vh;
+    width: min(100%, 900px);
     height: 10vh;
     background-image:
         url('../Images/OraclePartner.png'),
@@ -469,7 +469,7 @@ label {
 .UsefulIntro {
     width: 90%;
     margin: 15px auto 25px;
-    color: #D2A679;
+    color: #6F4E37;
     font-size: 16px;
     line-height: 1.7;
     text-align: center;
@@ -478,7 +478,7 @@ label {
 
 .UsefulSectionTitle {
     text-align: center;
-    color: #D2A679;
+    color: #6F4E37;
     margin: 35px 0 15px;
 }
 
@@ -792,4 +792,21 @@ label {
     }
 
 }
+/***************** ACCESSIBILITY IMPROVEMENTS *******************/
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #241812;
+    outline-offset: 3px;
+}
+
+.topnav a:focus-visible,
+.ApplyButton:focus-visible,
+.ResourceButton:focus-visible {
+    outline: 3px solid #FFF1DC;
+    outline-offset: 3px;
+}
+.columnCentre > h2 {
+    color: #6F4E37;
+}
